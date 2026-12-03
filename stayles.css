@@ -1,0 +1,88 @@
+.first-div {
+  background: #0303ae;
+  color: white;
+  text-align: center;
+}
+
+.link {
+  text-decoration: none;
+  color: white;
+  background-color: #0303ae;
+}
+
+.image-float-1 {
+  float: left;
+  margin-right: 20px;
+}
+
+.image-float-2 {
+  overflow: hidden;
+}
+
+.button {
+  background-color: #0303aa;
+  color: white;
+}
+
+.clear-fix {
+  clear: both;
+}
+#visit {
+  background-color: #0303aa;
+  color: white;
+}
+
+.html {
+  float: left;
+  width: 20%;
+  margin-right: 20px;
+}
+.css {
+  float: left;
+  width: 20%;
+  margin-right: 20px;
+}
+.javascript {
+  float: left;
+  width: 20%;
+  margin-right: 20px;
+}
+.react {
+  float: left;
+  width: 20%;
+  margin-right: 20px;
+}
+
+.senior-image {
+  float: left;
+  margin-right: 20px;
+}
+.pa {
+  color: #0303ae;
+}
+.front-image {
+  float: left;
+  margin-right: 20px;
+}
+.hamada {
+  background: white;
+}
+
+.fifth-div {
+  background: #0303ae;
+  color: white;
+}
+.URL {
+  color: white;
+  background-color: #323ba7;
+  margin: 10px;
+}
+
+.last-div {
+  background: #030360;
+  color: white;
+  text-align: center;
+}
+.mo {
+  color: #0303ae;
+}
